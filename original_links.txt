@@ -1,0 +1,27 @@
+<link rel='stylesheet' id='hfe-widgets-style-css' href='/wp-content/plugins/header-footer-elementor/inc/widgets-css/frontend.css?ver=2.8.6' media='all' />
+<link rel='stylesheet' id='contact-form-7-css' href='/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.1.5' media='all' />
+<link rel='stylesheet' id='hfe-style-css' href='/wp-content/plugins/header-footer-elementor/assets/css/header-footer-elementor.css?ver=2.8.6' media='all' />
+<link rel='stylesheet' id='elementor-frontend-css' href='/wp-content/plugins/elementor/assets/css/frontend.min.css?ver=4.0.1' media='all' />
+<link rel='stylesheet' id='elementor-post-11-css' href='/wp-content/uploads/elementor/css/post-11.css?ver=1775720032' media='all' />
+<link rel='stylesheet' id='elementor-post-77-css' href='/wp-content/uploads/elementor/css/post-77.css?ver=1775720032' media='all' />
+<link rel='stylesheet' id='elementor-post-13-css' href='/wp-content/uploads/elementor/css/post-13.css?ver=1775720032' media='all' />
+<link rel='stylesheet' id='elementor-post-50-css' href='/wp-content/uploads/elementor/css/post-50.css?ver=1775720032' media='all' />
+<link rel='stylesheet' id='aigocy-fonts-css' href='/wp-content/themes/aigocy/assets/fonts/fonts.css' media='all' />
+<link rel='stylesheet' id='aigocy-icomoon-css' href='/wp-content/themes/aigocy/assets/icon/icomoon/style.css' media='all' />
+<link rel='stylesheet' id='bootstrap-css' href='/wp-content/themes/aigocy/assets/css/bootstrap.min.css' media='all' />
+<link rel='stylesheet' id='swiper-css' href='/wp-content/plugins/elementor/assets/lib/swiper/v8/css/swiper.min.css?ver=8.4.5' media='all' />
+<link rel='stylesheet' id='animate-css' href='/wp-content/themes/aigocy/assets/css/animate.css' media='all' />
+<link rel='stylesheet' id='slick-css' href='/wp-content/themes/aigocy/assets/css/slick.css' media='all' />
+<link rel='stylesheet' id='aigocy-slick-css' href='/wp-content/themes/aigocy/assets/css/slick.theme.css' media='all' />
+<link rel='stylesheet' id='aigocy-unittest-css' href='/wp-content/themes/aigocy/assets/css/wordpress-unit-test.css' media='all' />
+<link rel='stylesheet' id='aigocy-style-css' href='/wp-content/themes/aigocy/assets/css/styles.css' media='all' />
+<link rel='stylesheet' id='hfe-elementor-icons-css' href='/wp-content/plugins/elementor/assets/lib/eicons/css/elementor-icons.min.css?ver=5.34.0' media='all' />
+<link rel='stylesheet' id='hfe-icons-list-css' href='/wp-content/plugins/elementor/assets/css/widget-icon-list.min.css?ver=3.24.3' media='all' />
+<link rel='stylesheet' id='hfe-social-icons-css' href='/wp-content/plugins/elementor/assets/css/widget-social-icons.min.css?ver=3.24.0' media='all' />
+<link rel='stylesheet' id='hfe-social-share-icons-brands-css' href='/wp-content/plugins/elementor/assets/lib/font-awesome/css/brands.css?ver=5.15.3' media='all' />
+<link rel='stylesheet' id='hfe-social-share-icons-fontawesome-css' href='/wp-content/plugins/elementor/assets/lib/font-awesome/css/fontawesome.css?ver=5.15.3' media='all' />
+<link rel='stylesheet' id='hfe-nav-menu-icons-css' href='/wp-content/plugins/elementor/assets/lib/font-awesome/css/solid.css?ver=5.15.3' media='all' />
+<link rel='stylesheet' id='elementor-gf-roboto-css' href='https://fonts.googleapis.com/css?family=Roboto:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&#038;display=swap' media='all'
+    />
+<link rel='stylesheet' id='elementor-gf-robotoslab-css' href='https://fonts.googleapis.com/css?family=Roboto+Slab:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&#038;display=swap'
+        media='all' />
